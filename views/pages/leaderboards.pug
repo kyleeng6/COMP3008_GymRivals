@@ -1,0 +1,43 @@
+html
+    head
+        link(rel="stylesheet" href="stylesheet.css")
+        title comp3008-a1
+		
+body
+    div#full-header
+        img#logo-header(src="gymrivals-high-resolution-logo-white-transparent.png", alt="GymRivals Logo")
+        include ../partials/header
+        br
+
+    //- Explore Page Content
+    div#leaderboard
+        div#bench-leaderboard
+            h1 Bench Leaderboard
+            if (topScores.topBenches.length == 0)
+                p No Benches 
+            else
+                each user, index in topScores.topBenches
+                    p #{index+1}. #{user.username}
+                
+        div#deadlift-leaderboard
+            h1 Deadlift Leaderboard
+            if (topScores.topDeadlifts.length == 0)
+                p No Deadlifts 
+            else
+                each user, index in topScores.topDeadlifts
+                    p #{index+1}. #{user.username}
+
+        div#squat-leaderboard
+            h1 Squat Leaderboard
+            if (topScores.topSquats.length == 0)
+                p No Squats 
+            else
+                each user, index in topScores.topSquats
+                    p #{index+1}. #{user.username}
+
+
+    br
+    br
+    br
+    br
+    include ../partials/footer

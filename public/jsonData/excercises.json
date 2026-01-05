@@ -1,0 +1,89 @@
+{
+    "chest": [
+        "Flat Barbell Bench Press",
+        "Incline Barbell Bench Press",
+        "Decline Barbell Bench Press",        
+        "Flat Dumbbell Press",
+        "Incline Dumbbell Press",
+        "Flat Dumbbell Fly",
+        "Incline Dumbbell Fly",
+        "Cable Fly",
+        "Machine Fly" 
+    ],
+
+    "back": [
+        "Pull-Ups",
+        "Chin-Ups",
+        "Lat Pulldowns",
+        "T-Bar Rows",
+        "Cable Rows",
+        "Deadlifts",
+        "Hyperextensions",
+        "Machine High-Row",
+        "Machine Straight-Row",
+        "Machine Low-Row",
+        "One-Arm Dumbbell Rows",
+        "Cable Face Pulls"
+    ],
+
+    "shoulders": [
+        "Dumbbell Shoulder Press",
+        "Machine Shoulder Press",
+        "Barbell Overhead Press",
+        "Dumbbell Front Raise",
+
+        "Dumbbell Lateral Raise",
+        "Cable Lateral Raise",
+        "Machine Lateral Raise",
+
+        "Reverse Dumbbell Fly",
+        "Reverse Machine Fly",
+        "Reverse Cable Fly"
+    ],
+
+    "triceps": [
+        "Tricep Cable Pushdowns",
+        "Tricep Cable Overhead Extensions",
+        "EZ-bar Skullcrushers",
+        "Dumbbell Skullcrushers"
+    ],
+
+    "forearms": [
+        "Reverse EZ-Bar Curl",
+        "Cable Wrist Curls"
+    ],
+
+    "biceps": [
+        "Standing Barbell Curls",
+        "Standing EZ-Bar Curls",
+        "Standing Dumbbell Curls",
+        "Incline Dumbbell Curls",
+        "Preacher Curls",
+        "Dumbbell Hammer Curls",
+        "Machine Curls"
+    ],
+
+    "quadriceps": [
+        "Quad Extensions",
+        "Barbell Back Squat",
+        "Barbell Front Squat",
+        "Leg Press",
+        "hack Squat"
+    ],
+
+    "hamstrings": [
+        "Lying Hamstring Curl",
+        "Seated Hamstring Curl"
+    ],
+
+    "calves": [
+        "Seated Calf-Raises",
+        "Standing Calf-Raises",
+        "Lying Calf-Raises"
+    ],
+
+    "glutes": [
+        "Glute Kickbacks"
+
+    ]
+}

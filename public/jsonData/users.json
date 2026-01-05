@@ -1,0 +1,24 @@
+[
+    { 
+        "username": "comp3008",
+        "password": "password",
+        "email": "comp3008@cmail.carleton.ca",
+        "leadboardStats": 
+            {
+            "bench": 999,
+            "deadlift": 999,
+            "squat": 999
+            } 
+    },
+    { 
+        "username": "person1",
+        "password": "person1",
+        "email": "person1@cmail.carleton.ca",
+        "leadboardStats": 
+            {
+            "bench": 1,
+            "deadlift": 1,
+            "squat": 1
+            } 
+    }   
+]

@@ -1,0 +1,36 @@
+html
+    head
+        link(rel="stylesheet" href="stylesheet.css")
+        title comp3008-a1
+		
+body(onload='init()')
+    include ../partials/header
+    br
+
+    div#home-title
+        img#logo(src="gymrivals-high-resolution-logo-white-transparent.png", alt="GymRivals Logo")
+        br
+        br
+        br
+        br
+        div#quote
+            text.quote-text "#{quote.quote}"
+            br
+            text.author &nbsp– #{quote.author}
+    
+    div#home
+        div#scheduled-workout
+            h2 Current Split: Leg Day
+
+            div#daily-task
+                if (session.loggedIn)
+                    a(class="daily-task" type="text/html" href="/dailytasks") View Daily Tasks
+                else
+                    a(class="daily-task" type="text/html" href="/login") Log-in / Register to view Daily Tasks
+
+    br
+    br
+    br
+    br
+    include ../partials/footer
+    script(src='/jsFiles/home.js')

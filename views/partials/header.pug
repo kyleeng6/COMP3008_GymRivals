@@ -1,0 +1,13 @@
+div#header
+    a(class="header" type="text/html" href="/home") HOME
+    | &nbsp &nbsp &nbsp
+    a(class="header" type="text/html" href="/explore") EXPLORE
+    | &nbsp &nbsp &nbsp
+    a(class="header" type="text/html" href="/training") MY TRAINING
+    | &nbsp &nbsp &nbsp
+    if (session.loggedIn)
+        a(class="header" type="text/html" href="/leaderboards") LEADERBOARDS
+        | &nbsp &nbsp &nbsp
+        a(class="header" type="text/html" href="/profile") MY PROFILE
+    else
+        a(class="header" type="text/html" href="/login") SIGN-IN / REGISTER

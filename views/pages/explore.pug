@@ -1,0 +1,36 @@
+html
+    head
+        link(rel="stylesheet" href="stylesheet.css")
+        title comp3008-a1
+		
+body
+    div#full-header
+        img#logo-header(src="gymrivals-high-resolution-logo-white-transparent.png", alt="GymRivals Logo")
+        include ../partials/header
+        br
+
+    //- Explore Page Content
+    div#explore
+        h1 Trending Workout Tutorials 
+        div#demos
+            each link in demos
+                iframe(id=link.type, src=link.src, frameborder="0", allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share", allowfullscreen)
+        
+        br
+        br
+        br
+        br
+        br
+        br
+
+        h1 Trending Recipes
+        div#recipes
+            each link in recipes
+                iframe(id=link.type, src=link.src, frameborder="0", allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share", allowfullscreen)
+
+
+    br
+    br
+    br
+    br
+    include ../partials/footer

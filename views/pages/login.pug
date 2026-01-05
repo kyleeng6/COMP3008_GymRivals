@@ -1,0 +1,45 @@
+html
+    head
+        link(rel="stylesheet" href="stylesheet.css")
+        title comp3008-a1
+		
+body
+    div#full-header
+        img#logo-header(src="gymrivals-high-resolution-logo-white-transparent.png", alt="GymRivals Logo")
+        include ../partials/header
+        br
+
+    //- Explore Page Content
+    div#login
+
+        div#login-form
+            h1 LOG-IN
+            form#login-form
+                label(for="username") Username:
+                input(type="text", id="username", placeholder="Enter your username", required, style="width: 200px;")
+                br
+                label(for="password") Password: 
+                input(type="password", id="password", placeholder="Enter your password", required, style="width: 200px;")
+                br
+                input(type="button", value="Login" onclick='sendLogin()')
+
+        div#login-form
+            h1 SIGN-UP
+            form#register-form
+                label(for="username") E-mail:
+                input(type="text", id="email", placeholder="Enter your username", required, style="width: 200px;")
+                br
+                label(for="username") Username:
+                input(type="text", id="username1", placeholder="Enter your username", required, style="width: 200px;")
+                br
+                label(for="password") Password: 
+                input(type="password", id="password2", placeholder="Enter your password", required, style="width: 200px;")
+                br
+                input(type="button", value="Register" onclick='sendRegistration()')
+    
+    br
+    br
+    br
+    br
+    include ../partials/footer
+    script(src='/jsFiles/login.js')
